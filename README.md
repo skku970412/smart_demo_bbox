@@ -86,8 +86,4 @@ run_all.ps1   백엔드+프론트 실행 (WS/비디오 포함)
 - Vite 5.4.11로 고정 (Node 20.11에서도 dev 서버 동작 확인).
 - Node 20.11 사용 시 경고는 무시 가능.
 - 한글 출력은 PowerShell 인코딩에 따라 일부 깨질 수 있으나 스크립트는 ASCII로 작성됨.
-# smartfact_demo_small_fullstack
-# smart_demo_bbox
-# smart_demo_bbox
-# smart_demo_bbox
 # smart_demo_bbox
